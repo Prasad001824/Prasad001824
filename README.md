@@ -1,7 +1,7 @@
 - 👋 Hi, I’m PRASAD
-- 👀 I’m interested in ... Coding, Networks and DevOps
-- 🌱 I’m currently learning ... AI
-- 💞️ I’m looking to collaborate on ... Gaming Dev
+- 👀 I’m interested in ... Networks and Cybersecurity
+- 🌱 I’m currently learning ... Network Security
+- 💞️ I’m looking to collaborate on ... SOC 
 - 📫 How to reach me ... Ping: prasad001824@gmail.com
 - 😄 Pronouns: ...He/Him
 - ⚡ Fun fact: ... Single And Gamer(both are Same)
